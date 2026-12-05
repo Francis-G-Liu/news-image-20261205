@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261205/Francis-G-Liu/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/Francis-G-Liu/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-The World in One Day: a 1024x1024 news front page summing up Saturday 5 December 2026 in 32 stories across six continents — the Hormuz mine war as the lead, the Reko Diq hostage attack, the Fujian tunnel fire, Ukraine strikes, Gaza's flooded camps, markets, climate and sport. Every story happened or was first reported on 5 December 2026, with its source outlet named in the image; claims that could not be independently confirmed that day are marked "claim" and ringed on the map. `main.ts` draws the page pixel by pixel with the Node standard library only (its own stroke font, supersampling canvas and deterministic PNG encoder), so both runs write identical bytes.
+The World in One Day: a 1024x1024 front page that sums up Saturday 5 December 2026 in 34 stories across six continents. The Hormuz mine war leads — a U.S. jet down, tankers burning off Fujairah, Tehran holding its reopening terms — followed by Ukraine strikes and the Moscow transcript row, a markets close strip, six boxed stories (the Fujian tunnel fire, the Reko Diq hostage attack, the Sarov blast, the Hasan execution, Gaza's flooded camps, the payrolls miss), a 23-item "Around the world in 60 seconds" and a FLASH ticker. Every story happened or was first reported on 5 December 2026 and carries its outlet and the date in the image; claims that could not be confirmed that day are marked as claims, and the claimed mines are ringed in the strait panel. `main.ts` draws the page with the Node standard library only — its own stroke font, a supersampling canvas and a deterministic PNG encoder — so both runs write identical bytes.
 
 ## Run it
 
@@ -12,59 +12,53 @@ The World in One Day: a 1024x1024 news front page summing up Saturday 5 December
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-## The 32 stories
+## The 34 stories
 
-Numbers match the pins on the world map in the image.
+### Lead: Strait of Hormuz
 
-### Asia
+1. **A U.S. F-16 went down off Oman**; a drone boat rescued the pilot, "in great shape". Iran claims friendly fire (claim). — BBC News, France 24
+2. **Tankers burned off Fujairah** after overnight attacks; Iran's Guards claim three struck mines (unconfirmed). An Indian crew of 33 is safe. — Middle East Eye, The Hindu
+3. **Tehran holds its terms**: no exceptions on reopening Hormuz, Foreign Minister Araghchi said in Doha; Vice President Vance met Qatari and UAE officials. — Middle East Eye, CBS News
 
-1. **F-16 down near Hormuz; pilot rescued** — Iran says the US F-16 was hit by friendly fire (claim); Trump says the pilot, picked up by a drone boat, is "in great shape". — BBC News, France 24
-2. **Tankers burn off UAE after attacks** — Iran's Revolutionary Guards claim three tankers struck mines overnight (unconfirmed); tankers were hit off Fujairah and an Indian crew of 33 was safe. — Middle East Eye, The Hindu
-3. **Iran firm on Hormuz reopening terms** — Foreign Minister Araghchi said in Doha there would be no exceptions to Iran's conditions; Vice President Vance met Qatari and UAE officials. — Middle East Eye, CBS News
-4. **Saudi downs Houthi missile** — A missile aimed at Riyadh was intercepted; a ballistic missile damaged the pier at Farasan Island, with no deaths. — Fox News, The Straits Times
-5. **Reko Diq attack: 5 dead** — Separatist militants attacked Barrick's Reko Diq copper-gold mine in Balochistan, killing five and taking about two dozen hostages, including foreigners; about 950 people were rescued. — BBC News, France 24
-6. **Fujian tunnel fire kills 26** — A truck fire in an expressway tunnel in Ningde, Fujian, killed 26 people, most of them in a bus; state media called it the deadliest road tunnel fire since 1999. — CBS News, The Guardian
-7. **Gaza camps flood** — Heavy rain flooded tent camps sheltering about 1.4 million displaced people; 22,000 tents were flooded and the WHO reported more than 570 suspected meningitis cases since mid-October. — South China Morning Post, UN News
-8. **Hezbollah protests** — Hezbollah leader Naim Qassem vowed more protests as Lebanon's government pushes to disarm the group; police and demonstrators clashed. — The Straits Times, DW
-9. **India raises rates 50 points** — The Reserve Bank of India raised interest rates by half a percentage point; the Sensex still rose 0.52%. — Yonhap
-10. **Papua toll reaches 62** — The death toll from riots in Indonesia's Papua region reached 62, with more than 50 civilians among the dead. — RNZ Pacific, BBC News
-11. **Yoon term cut to 23 years** — The Seoul High Court reduced former president Yoon Suk Yeol's sentence from 30 to 23 years over drone incursions into North Korea. — AFP
-12. **Tianwen-2 samples asteroid** — China's Tianwen-2 probe collected its first samples from near-Earth asteroid 2016 HO3. — South China Morning Post
+### Secondary band
 
-### Europe
+4. **Ukraine: strikes kill 8+** — a Russian attack hit Kyiv, the Kaniv hydroelectric dam and Zaporizhzhia; at least eight dead, one report says 12. — Le Monde, The Guardian
+5. **Moscow: "transcript is fake"** — Russia summoned the UK and French ambassadors over a purported Macron-Burnham call transcript both governments deny. — BBC News, CBS News
 
-13. **Russian strikes kill 8+** — A large Russian attack killed at least eight people in Kyiv, Kaniv and Zaporizhzhia (another report put the toll at 12); the Kaniv hydroelectric dam was a main target. — Le Monde, The Guardian
-14. **Sarov nuclear blast kills 5** — Five people died in an explosion and fire at Russia's Sarov nuclear research centre; officials said it was a non-nuclear area and radiation was normal (official claim). — BBC News, DW
-15. **Moscow: transcript is "fake"** — Russia summoned the UK and French ambassadors over a purported Macron–Burnham call transcript that both governments called a crude forgery. — BBC News, CBS News
-16. **Spain elects conservatives** — Spain's conservatives won the election, ending Pedro Sánchez's time in power since 2018; Argentina's Milei was among the first to celebrate. — Folha de S.Paulo, NZZ
-17. **Shadow fleet targeted** — France and Britain led a Paris meeting on tougher measures against Russia's sanctions-busting shadow fleet; 18 vessels have been boarded in 18 months. — Le Figaro, NZZ
-18. **Russia builds near Finland** — Satellite images show Russia has quickly expanded military sites near Finland; Estonia closed its border and France will halve tourist visas for Russians. — Japan Times, Le Monde
-19. **Gaia maps 2 billion stars** — The European Space Agency's Gaia mission released a new dataset mapping about two billion stars in the Milky Way. — Phys.org
+### Boxed stories
 
-### Africa
+6. **China: 26 dead in Fujian tunnel fire** — a truck blaze in a Ningde expressway tunnel killed 26, most of them in a bus; the deadliest road tunnel fire since 1999. — CBS News, The Guardian
+7. **Pakistan: mine attack, 5 dead, hostages held** — separatists stormed Barrick's Reko Diq copper-gold mine in Balochistan; about 24 hostages including foreigners, some 950 people rescued. — BBC News, France 24
+8. **Russia: blast at Sarov nuclear centre kills 5** — an explosion and fire at the nuclear research centre; officials say radiation is normal (official claim). — BBC News, DW
+9. **United States: Hasan faces firing squad today** — Fort Hood killer Nidal Hasan; the first U.S. military execution since 1945, after the Supreme Court declined to halt it. — BBC News, France 24
+10. **Gaza: camps flood; 1.4M in tents** — heavy rain flooded 22,000 tents sheltering displaced families; the WHO reports 570+ suspected meningitis cases since mid-October. — South China Morning Post, UN News
+11. **Markets: payrolls fall 6,000; stocks slide** — U.S. employers cut 6,000 jobs in November against a forecast +90,000 gain, clouding the Federal Reserve's rate call. Close 5 Dec 2026: S&P 500 -1.47%, Nasdaq -2.37%, Nikkei -2.78%, Brent $91.63, gold $3,783, Bitcoin $40,812 (-5.0%). — CNBC, BBC Business
 
-20. **Gambia votes on 3rd term** — Gambians voted for president; incumbent Adama Barrow, favoured against six challengers, seeks a third term amid high prices and blackouts. — Africanews, DW
-21. **Gunmen kill 50+ in Nigeria** — Gunmen killed at least 50 people in villages in Nigeria's Middle Belt, where farmer–herder land disputes are worsened by climate change. — The Hindu
-22. **Ethiopia backs presidency** — Parliament approved constitutional changes shifting power to a president; Abiy Ahmed is set to become president in April 2027 and could remain in power until 2039. — France 24, AllAfrica
-23. **Ebola vaccine trial hope** — A trial Ebola vaccine is bringing hope in DR Congo, which has faced repeated outbreaks. — Euronews
-24. **El Niño strongest on record** — The UN weather agency said the current El Niño is the strongest on record; in Somalia suspected cholera cases rose more than 60% in three weeks amid floods. — BBC Science, AllAfrica
+### Around the world in 60 seconds
 
-### North America
-
-25. **Fort Hood: firing squad** — Nidal Hasan, who killed 13 people at Fort Hood in 2009, was set to face a firing squad after the Supreme Court declined to halt the execution — the first US military execution since 1945. — BBC News, France 24
-26. **AI worries hit stocks** — US stocks fell, with the S&P 500 down 1.47%; Nvidia slid as its CEO scandal deepened and the OECD warned an AI sell-off could hurt growth. — BBC Business, CNBC
-27. **US cuts 6,000 jobs** — US employers cut 6,000 jobs in November against forecasts of a 90,000 gain, complicating the Federal Reserve's rate decision. — CNBC, BBC Business
-28. **Bitcoin below $41,000** — Bitcoin traded below $41,000, down 5% on the day to a two-year low, on fears that AI and quantum computing could break its encryption. — CNBC
-29. **TSMC adds $100bn** — TSMC raised its Arizona investment by $100 billion to $265 billion at a Phoenix groundbreaking attended by President Trump. — CNBC
-
-### South America
-
-30. **Lula warns Mercosur** — Brazil's President Lula warned Argentina and Uruguay that Brazil could negotiate trade deals alone; Argentina's Milei took over the bloc's rotating presidency. — Euronews, Folha de S.Paulo
-31. **González returns home** — Edmundo González, widely seen as winner of Venezuela's last presidential vote, returned from exile; opposition leader Machado's convoy was pelted with stones and bottles. — The Guardian, The Straits Times
-
-### Oceania
-
-32. **Sydney Sixers win WBBL** — The Sydney Sixers beat the Perth Scorchers by one wicket in a last-over finish to win their third Women's Big Bash League title. — ABC News (Australia), Sky Sports
+12. **Saudi Arabia**: a missile aimed at Riyadh was intercepted; the Farasan Island pier was damaged, no deaths. — Fox News
+13. **Lebanon**: Hezbollah vows more protests as the government pushes disarmament; clashes in Beirut. — DW
+14. **India**: the Reserve Bank raised rates by 50 points; the Sensex still rose 0.52%. — Yonhap
+15. **Papua**: the riot death toll in Indonesia's Papua region reached 62, more than 50 of them civilians. — RNZ Pacific
+16. **South Korea**: former president Yoon Suk Yeol's sentence was cut from 30 to 23 years over drone incursions into North Korea. — AFP
+17. **Space**: China's Tianwen-2 collected its first samples from near-Earth asteroid 2016 HO3. — South China Morning Post
+18. **Spain**: conservatives won the election, ending Pedro Sanchez's time in power since 2018. — Folha de S.Paulo
+19. **Europe**: France and Britain led a Paris push for tougher measures against Russia's shadow fleet; 18 vessels boarded in 18 months. — Le Figaro
+20. **Finland**: satellite images show Russia expanding military sites near the border; Estonia closed a crossing. — Japan Times
+21. **Science**: ESA's Gaia released a new dataset mapping about two billion Milky Way stars. — Phys.org
+22. **Gambia**: voters decided on incumbent Adama Barrow's bid for a third term amid high prices and blackouts. — Africanews
+23. **Nigeria**: gunmen killed 50+ people in Middle Belt villages amid farmer-herder land disputes. — The Hindu
+24. **Ethiopia**: parliament backed constitutional changes shifting power to a president; Abiy Ahmed could remain in power until 2039. — France 24
+25. **DR Congo**: a trial Ebola vaccine is bringing hope after repeated outbreaks. — Euronews
+26. **Climate**: the UN weather agency says the current El Niño is the strongest on record; suspected cholera cases in Somalia rose more than 60% in three weeks. — BBC Science
+27. **Climate**: November was the first month past 2°C of warming. — Copernicus
+28. **Markets**: AI worries hit stocks; Nvidia slid as its CEO scandal deepened and the OECD warned an AI sell-off could hurt growth. — CNBC
+29. **Bitcoin**: below $41,000, down 5% to a two-year low on fears that AI and quantum computing could break its encryption. — CNBC
+30. **Tech**: TSMC raised its Arizona investment by $100 billion to $265 billion. — CNBC
+31. **Mercosur**: Brazil's President Lula warned Brazil could negotiate trade deals alone; Argentina's Milei took over the bloc's rotating presidency. — Euronews
+32. **Venezuela**: Edmundo Gonzalez returned from exile; opposition leader Machado's convoy was pelted with stones and bottles. — The Guardian
+33. **Sport**: the Sydney Sixers beat the Perth Scorchers by one wicket to win their third Women's Big Bash League title. — ABC News (Australia)
+34. **Tunisia**: 23 migrants dead, four of them children. — Reuters
 
 ---
 
