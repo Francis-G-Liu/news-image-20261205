@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261205/Francis-G-Liu/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/Francis-G-Liu/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-The World in One Day: a 1024x1024 news front page summing up Saturday 5 December 2026 in 36 stories across six continents — the Hormuz jet-and-tanker crisis as the lead, Ukraine's night strikes and the Doha Forum, the Fujian tunnel fire, the Reko Diq hostage attack, Gaza's flooded tent camps, Congo's Ebola toll, Spain's change of government, markets, climate and sport. Every story happened or was first reported on 5 December 2026, with its source outlet named in the image and listed below. `main.ts` draws the page pixel by pixel with the Node standard library only (its own bitmap font, rasteriser and deterministic PNG encoder), so both runs write identical bytes.
+The World in One Day: a 1024x1024 news front page summing up Saturday 5 December 2026 in 32 stories across six continents — the Hormuz mine war as the lead, the Reko Diq hostage attack, the Fujian tunnel fire, Ukraine strikes, Gaza's flooded camps, markets, climate and sport. Every story happened or was first reported on 5 December 2026, with its source outlet named in the image; claims that could not be independently confirmed that day are marked "claim" and ringed on the map. `main.ts` draws the page pixel by pixel with the Node standard library only (its own stroke font, supersampling canvas and deterministic PNG encoder), so both runs write identical bytes.
 
 ## Run it
 
@@ -12,69 +12,59 @@ The World in One Day: a 1024x1024 news front page summing up Saturday 5 December
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-## Stories and sources (all dated 5 December 2026)
+## The 32 stories
 
-Lead — Strait of Hormuz:
+Numbers match the pins on the world map in the image.
 
-1. US F-16 down in the strait; pilot rescued by drone boat — Reuters (reporting WSJ)
-2. Iran says the jet was hit by friendly fire; cause unconfirmed — Iran military statement
-3. Two tankers afire off Fujairah, UAE — UKMTO / shipping monitors
-+ CENTCOM: second mine-laying sea drone destroyed — US Central Command
+### Asia
 
-Europe:
+1. **F-16 down near Hormuz; pilot rescued** — Iran says the US F-16 was hit by friendly fire (claim); Trump says the pilot, picked up by a drone boat, is "in great shape". — BBC News, France 24
+2. **Tankers burn off UAE after attacks** — Iran's Revolutionary Guards claim three tankers struck mines overnight (unconfirmed); tankers were hit off Fujairah and an Indian crew of 33 was safe. — Middle East Eye, The Hindu
+3. **Iran firm on Hormuz reopening terms** — Foreign Minister Araghchi said in Doha there would be no exceptions to Iran's conditions; Vice President Vance met Qatari and UAE officials. — Middle East Eye, CBS News
+4. **Saudi downs Houthi missile** — A missile aimed at Riyadh was intercepted; a ballistic missile damaged the pier at Farasan Island, with no deaths. — Fox News, The Straits Times
+5. **Reko Diq attack: 5 dead** — Separatist militants attacked Barrick's Reko Diq copper-gold mine in Balochistan, killing five and taking about two dozen hostages, including foreigners; about 950 people were rescued. — BBC News, France 24
+6. **Fujian tunnel fire kills 26** — A truck fire in an expressway tunnel in Ningde, Fujian, killed 26 people, most of them in a bus; state media called it the deadliest road tunnel fire since 1999. — CBS News, The Guardian
+7. **Gaza camps flood** — Heavy rain flooded tent camps sheltering about 1.4 million displaced people; 22,000 tents were flooded and the WHO reported more than 570 suspected meningitis cases since mid-October. — South China Morning Post, UN News
+8. **Hezbollah protests** — Hezbollah leader Naim Qassem vowed more protests as Lebanon's government pushes to disarm the group; police and demonstrators clashed. — The Straits Times, DW
+9. **India raises rates 50 points** — The Reserve Bank of India raised interest rates by half a percentage point; the Sensex still rose 0.52%. — Yonhap
+10. **Papua toll reaches 62** — The death toll from riots in Indonesia's Papua region reached 62, with more than 50 civilians among the dead. — RNZ Pacific, BBC News
+11. **Yoon term cut to 23 years** — The Seoul High Court reduced former president Yoon Suk Yeol's sentence from 30 to 23 years over drone incursions into North Korea. — AFP
+12. **Tianwen-2 samples asteroid** — China's Tianwen-2 probe collected its first samples from near-Earth asteroid 2016 HO3. — South China Morning Post
 
-4. Ukraine: overnight strikes kill 4, Kaniv dam hit; 25 cruise missiles and 123 drones reported — President Zelenskyy / Ukrainian authorities
-5. MI6 chief at Doha Forum: over 600,000 Russian troops killed (claim) — Associated Press
-6. Kremlin: Europe must clarify its position before talks format changes — Peskov / TASS reports
-7. Polish jets intercept Russian Il-20 over the Baltic — Polish military
-8. Spain: PP 134 seats + Vox 52 end the Sánchez era — election results
-9. Mercedes labour deal saves German plants, €7bn investment — Reuters
-10. Chelsea 3-0 Liverpool; Man Utd bus blocked by protesters — Reuters Sport
-35. Marchand smashes 400m medley world record, 3:52.23 — Reuters Sport
-36. Errol Musk in Rome intensive care after suspected mini-stroke — Reuters / hospital
+### Europe
 
-Asia + Middle East:
+13. **Russian strikes kill 8+** — A large Russian attack killed at least eight people in Kyiv, Kaniv and Zaporizhzhia (another report put the toll at 12); the Kaniv hydroelectric dam was a main target. — Le Monde, The Guardian
+14. **Sarov nuclear blast kills 5** — Five people died in an explosion and fire at Russia's Sarov nuclear research centre; officials said it was a non-nuclear area and radiation was normal (official claim). — BBC News, DW
+15. **Moscow: transcript is "fake"** — Russia summoned the UK and French ambassadors over a purported Macron–Burnham call transcript that both governments called a crude forgery. — BBC News, CBS News
+16. **Spain elects conservatives** — Spain's conservatives won the election, ending Pedro Sánchez's time in power since 2018; Argentina's Milei was among the first to celebrate. — Folha de S.Paulo, NZZ
+17. **Shadow fleet targeted** — France and Britain led a Paris meeting on tougher measures against Russia's sanctions-busting shadow fleet; 18 vessels have been boarded in 18 months. — Le Figaro, NZZ
+18. **Russia builds near Finland** — Satellite images show Russia has quickly expanded military sites near Finland; Estonia closed its border and France will halve tourist visas for Russians. — Japan Times, Le Monde
+19. **Gaia maps 2 billion stars** — The European Space Agency's Gaia mission released a new dataset mapping about two billion stars in the Milky Way. — Phys.org
 
-11. Fujian Jikeng Tunnel truck fire kills 26 — Xinhua / CCTV
-12. Reko Diq mine attack: 5 killed, dozens taken hostage — Pakistan officials
-13. China Coast Guard water cannon against Philippine vessel — Reuters / China Coast Guard
-14. India IOC approves $1.8bn green ammonia and petrochemical projects — Reuters
-15. Gaza floods: 22,000 tents swamped, meningitis cases rise — WHO / Gaza reports
-16. Hezbollah vows protests against the Lebanese government — Reuters
-17. Israeli Apache damaged by small-arms fire over Syria, crew safe — IDF
-18. Iran FM at Doha Forum: US achieved none of its war goals — Doha Forum reports
+### Africa
 
-Africa:
+20. **Gambia votes on 3rd term** — Gambians voted for president; incumbent Adama Barrow, favoured against six challengers, seeks a third term amid high prices and blackouts. — Africanews, DW
+21. **Gunmen kill 50+ in Nigeria** — Gunmen killed at least 50 people in villages in Nigeria's Middle Belt, where farmer–herder land disputes are worsened by climate change. — The Hindu
+22. **Ethiopia backs presidency** — Parliament approved constitutional changes shifting power to a president; Abiy Ahmed is set to become president in April 2027 and could remain in power until 2039. — France 24, AllAfrica
+23. **Ebola vaccine trial hope** — A trial Ebola vaccine is bringing hope in DR Congo, which has faced repeated outbreaks. — Euronews
+24. **El Niño strongest on record** — The UN weather agency said the current El Niño is the strongest on record; in Somalia suspected cholera cases rose more than 60% in three weeks amid floods. — BBC Science, AllAfrica
 
-19. DR Congo Bundibugyo Ebola: 12,550 cases, 6,209 deaths — WHO
-20. Gambia votes for president; Barrow seeks third term — Reuters
-21. Nigeria NNPP sues Kano governor over defection — court filing reports
-22. Ghana 7-0 Papua New Guinea, South Africa 3-0 Uzbekistan near 2027 Women's World Cup — Reuters Sport
-23. 23 migrants drown off Mahdia, Tunisia — coastguard reports
+### North America
 
-North America:
+25. **Fort Hood: firing squad** — Nidal Hasan, who killed 13 people at Fort Hood in 2009, was set to face a firing squad after the Supreme Court declined to halt the execution — the first US military execution since 1945. — BBC News, France 24
+26. **AI worries hit stocks** — US stocks fell, with the S&P 500 down 1.47%; Nvidia slid as its CEO scandal deepened and the OECD warned an AI sell-off could hurt growth. — BBC Business, CNBC
+27. **US cuts 6,000 jobs** — US employers cut 6,000 jobs in November against forecasts of a 90,000 gain, complicating the Federal Reserve's rate decision. — CNBC, BBC Business
+28. **Bitcoin below $41,000** — Bitcoin traded below $41,000, down 5% on the day to a two-year low, on fears that AI and quantum computing could break its encryption. — CNBC
+29. **TSMC adds $100bn** — TSMC raised its Arizona investment by $100 billion to $265 billion at a Phoenix groundbreaking attended by President Trump. — CNBC
 
-24. Nvidia delays quarterly 10-Q, discloses material weaknesses — SEC filing
-25. Bitcoin falls 13.8% to $41,399 — Reuters
-26. OpenAI and Anthropic rush cryptography safeguards; NSA warns of AI threat — Reuters
-27. Heat storms breed monster pyroCb wildfires — Reuters Investigates
-28. Kate Douglass breaks 50m freestyle world record twice — Reuters Sport
+### South America
 
-South America:
+30. **Lula warns Mercosur** — Brazil's President Lula warned Argentina and Uruguay that Brazil could negotiate trade deals alone; Argentina's Milei took over the bloc's rotating presidency. — Euronews, Folha de S.Paulo
+31. **González returns home** — Edmundo González, widely seen as winner of Venezuela's last presidential vote, returned from exile; opposition leader Machado's convoy was pelted with stones and bottles. — The Guardian, The Straits Times
 
-29. Venezuela, Haiti and El Salvador advance in Women's World Cup playoffs — Reuters Sport
-30. Ecuador beat Chinese Taipei 2-1 but exit the playoffs — Reuters Sport
-31. Bovespa slips 0.25% to 170,284 — market data
+### Oceania
 
-Oceania:
-
-32. Sydney Sixers win third WBBL title — ABC / One Turn
-33. Heatwave: extreme fire danger across south-eastern Australia — Bureau of Meteorology
-34. New Zealand coalition one seat short; government talks continue — AP / ABC Pacific
-
-Flash strip: Narang named India's Olympic chief (Reuters); Gaza aid stuck at inspection sites (activists); Pakistan troops deployed to Saudi Arabia (military statements); Houthi official warns US action on Iran would raise global costs; Doha Forum leaders frustrated as wars drag on; Papua New Guinea rejects Bougainville independence bid (ABC Pacific). Markets: S&P 500 7,297 (-1.47%), FTSE 100 10,976 (+0.46%), Brent $91.63 (-1.4%).
-
-Casualty and war claims are attributed to their sources above; contested claims (Hormuz mine and tanker reports, MI6 casualty figures) are labelled as claims in the image.
+32. **Sydney Sixers win WBBL** — The Sydney Sixers beat the Perth Scorchers by one wicket in a last-over finish to win their third Women's Big Bash League title. — ABC News (Australia), Sky Sports
 
 ---
 
